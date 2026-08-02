@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>FF HACK PRO MAX 🔥</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* ... toàn bộ CSS giữ nguyên như cũ ... */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            user-select: none;
+        }
+        body {
+            background: #0a0a0a;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 12px;
+            overflow: hidden;
+            position: relative;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 30% 50%, #2a0a0a 0%, #0a0a0a 70%);
+            animation: bgPulse 8s ease-in-out infinite alternate;
+            z-index: -2;
+        }
+        @keyframes bgPulse {
+            0% { transform: scale(1); opacity: 0.8; }
+            100% { transform: scale(1.2); opacity: 1; }
+        }
+        #particleCanvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .app-container {
+            width: 100%;
+            max-width: 460px;
+            background: rgba(18, 18, 18, 0.92);
+            backdrop-filter: blur(20px);
+            border-radius: 40px;
+            padding: 24px 18px 30px;
+            box-shadow: 0 30px 100px rgba(255, 0, 0, 0.25), inset 0 1px 0 rgba(255, 0, 0, 0.2);
+            border: 1px solid #3a0a0a;
+            position: relative;
+            z-index: 10;
+            animation: containerGlow 4s infinite alternate;
+        }
+        @keyframes containerGlow {
+            0% { box-shadow: 0 30px 100px rgba(255, 0, 0, 0.2), 0 0 40px rgba(255, 0, 0, 0.1); }
+            100% { box-shadow: 0 30px 120px rgba(255, 0, 0, 0.5), 0 0 80px rgba(255, 0, 0, 0.2); }
+        }
+
+        #loginScreen {
+            display: block;
+            animation: fadeIn 0.8s ease;
+        }
+        .login-title {
+            text-align: center;
+            font-size: 38px;
+            font-weight: 900;
+            letter-spacing: 6px;
+            margin-bottom: 2px;
+            background: linear-gradient(135deg, #ff1a1a, #ff4d4d, #ff1a1a, #cc0000);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradShift 3s ease-in-out infinite;
+            text-shadow: 0 0 40px rgba(255, 0, 0, 0.3);
+        }
+        @keyframes gradShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .login-sub {
+            text-align: center;
+            color: #aa3333;
+            font-size: 14px;
+            letter-spacing: 4px;
+            margin-bottom: 30px;
+            font-weight: 300;
+            text-transform: uppercase;
+            animation: blinkText 2s infinite;
+        }
+        @keyframes blinkText {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+        .input-group {
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 60px;
+            border: 1px solid #3a1515;
+            padding: 4px 20px;
+            display: flex;
+            align-items: center;
+            margin-bottom: 16px;
+            transition: all 0.3s;
+            animation: inputPulse 2s infinite;
+        }
+        @keyframes inputPulse {
+            0% { border-color: #3a1515; }
+            50% { border-color: #ff1a1a; }
+            100% { border-color: #3a1515; }
+        }
+        .input-group:focus-within {
+            border-color: #ff1a1a;
+            box-shadow: 0 0 40px rgba(255, 0, 0, 0.3);
+            animation: none;
+        }
+        .input-group i {
+            color: #aa3333;
+            font-size: 18px;
+            margin-right: 14px;
+        }
+        .input-group input {
+            background: transparent;
+            border: none;
+            outline: none;
+            color: #eee;
+            font-size: 16px;
+            padding: 16px 0;
+            width: 100%;
+        }
+        .input-group input::placeholder {
+            color: #553333;
+        }
+        .btn-primary {
+            width: 100%;
+            padding: 16px;
+            border: none;
+            border-radius: 60px;
+            background: linear-gradient(135deg, #cc0000, #ff1a1a);
+            color: #fff;
+            font-size: 18px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: all 0.2s;
+            box-shadow: 0 8px 30px rgba(255, 0, 0, 0.4);
+            text-transform: uppercase;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-primary::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, transparent 70%);
+            animation: btnShine 3s infinite;
+        }
+        @keyframes btnShine {
+            0% { transform: translateX(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) rotate(45deg); }
+        }
+        .btn-primary:active {
+            transform: scale(0.95);
+            box-shadow: 0 4px 15px rgba(255, 0, 0, 0.6);
+        }
+        #loginError {
+            color: #ff4d4d;
+            font-size: 14px;
+            text-align: center;
+            margin-top: 12px;
+            min-height: 24px;
+            font-weight: 600;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+        }
+        .key-hint {
+            margin-top: 20px;
+            color: #553333;
+            font-size: 11px;
+            text-align: center;
+            border-top: 1px solid #2a0a0a;
+            padding-top: 16px;
+            letter-spacing: 0.5px;
+        }
+        .key-hint strong {
+            color: #aa3333;
+        }
+
+        #mainScreen {
+            display: none;
+            animation: fadeIn 0.6s ease;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .main-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #2a0a0a;
+        }
+        .main-header h2 {
+            color: #eee;
+            font-size: 24px;
+            font-weight: 800;
+            text-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+        }
+        .main-header h2 i {
+            color: #ff1a1a;
+            margin-right: 10px;
+            animation: iconPulse 2s infinite;
+        }
+        @keyframes iconPulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+        }
+        .main-header .user-badge {
+            background: rgba(255, 0, 0, 0.15);
+            padding: 6px 18px;
+            border-radius: 40px;
+            color: #ff4d4d;
+            font-size: 13px;
+            border: 1px solid #3a1515;
+            font-weight: 700;
+            letter-spacing: 1px;
+            animation: badgeGlow 2s infinite;
+        }
+        @keyframes badgeGlow {
+            0% { box-shadow: 0 0 10px rgba(255, 0, 0, 0.1); }
+            50% { box-shadow: 0 0 25px rgba(255, 0, 0, 0.3); }
+            100% { box-shadow: 0 0 10px rgba(255, 0, 0, 0.1); }
+        }
+
+        .perm-card {
+            background: rgba(255, 0, 0, 0.04);
+            border-radius: 20px;
+            padding: 14px 18px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-left: 4px solid #ff1a1a;
+            margin-bottom: 24px;
+            border: 1px solid #2a0a0a;
+            transition: all 0.3s;
+            animation: permPulse 3s infinite;
+        }
+        @keyframes permPulse {
+            0% { border-left-color: #ff1a1a; }
+            50% { border-left-color: #ff6666; }
+            100% { border-left-color: #ff1a1a; }
+        }
+        .perm-card .perm-text {
+            color: #ccc;
+            font-size: 14px;
+        }
+        .perm-card .perm-text i {
+            color: #ff1a1a;
+            margin-right: 10px;
+        }
+        .perm-card .perm-text small {
+            display: block;
+            color: #664444;
+            font-size: 11px;
+            margin-top: 4px;
+        }
+        .btn-perm {
+            background: rgba(255, 0, 0, 0.15);
+            border: 1px solid #4a1a1a;
+            padding: 8px 18px;
+            border-radius: 40px;
+            color: #ff4d4d;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+            white-space: nowrap;
+            text-transform: uppercase;
+        }
+        .btn-perm.granted {
+            background: rgba(0, 200, 0, 0.15);
+            border-color: #00aa00;
+            color: #66ff66;
+        }
+        .btn-perm:active {
+            transform: scale(0.94);
+        }
+
+        .menu-toggle-area {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.02);
+            padding: 10px 18px;
+            border-radius: 60px;
+            border: 1px solid #2a0a0a;
+            margin-bottom: 10px;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        .menu-toggle-area:hover {
+            border-color: #4a1a1a;
+        }
+        .menu-toggle-area span {
+            color: #ddd;
+            font-weight: 700;
+            font-size: 16px;
+            letter-spacing: 1px;
+        }
+        .menu-toggle-area span i {
+            color: #ff1a1a;
+            margin-right: 12px;
+        }
+        .toggle {
+            position: relative;
+            width: 60px;
+            height: 32px;
+            background: #2a0a0a;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: background 0.3s;
+            flex-shrink: 0;
+            border: 1px solid #4a1a1a;
+        }
+        .toggle.active {
+            background: #cc0000;
+            border-color: #ff1a1a;
+            box-shadow: 0 0 30px rgba(255, 0, 0, 0.5);
+        }
+        .toggle .knob {
+            position: absolute;
+            top: 3px;
+            left: 3px;
+            width: 24px;
+            height: 24px;
+            background: #fff;
+            border-radius: 50%;
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+        }
+        .toggle.active .knob {
+            transform: translateX(28px);
+        }
+
+        /* Float Menu */
+        #floatMenu {
+            position: fixed;
+            top: 60px;
+            left: 20px;
+            right: 20px;
+            max-width: 440px;
+            margin: 0 auto;
+            background: rgba(20, 10, 10, 0.95);
+            backdrop-filter: blur(20px);
+            border-radius: 32px;
+            padding: 18px 16px 20px;
+            border: 1px solid #4a1a1a;
+            box-shadow: 0 30px 80px rgba(0,0,0,0.9), 0 0 60px rgba(255,0,0,0.2);
+            z-index: 99999;
+            display: none;
+            transition: opacity 0.3s, transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+            transform: scale(0.9) translateY(-20px);
+            opacity: 0;
+            cursor: grab;
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+        #floatMenu::-webkit-scrollbar {
+            width: 4px;
+        }
+        #floatMenu::-webkit-scrollbar-thumb {
+            background: #ff1a1a;
+            border-radius: 10px;
+        }
+        #floatMenu.open {
+            display: block;
+            transform: scale(1) translateY(0);
+            opacity: 1;
+        }
+        #floatMenu:active {
+            cursor: grabbing;
+        }
+
+        .float-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #2a0a0a;
+            margin-bottom: 14px;
+            cursor: grab;
+        }
+        .float-header:active {
+            cursor: grabbing;
+        }
+        .float-header .title {
+            color: #ff4d4d;
+            font-weight: 800;
+            font-size: 20px;
+            letter-spacing: 2px;
+            text-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+        }
+        .float-header .title i {
+            margin-right: 10px;
+        }
+        .float-close {
+            background: none;
+            border: none;
+            color: #aa3333;
+            font-size: 24px;
+            cursor: pointer;
+            padding: 0 8px;
+            transition: 0.3s;
+        }
+        .float-close:hover {
+            color: #ff4d4d;
+            transform: rotate(90deg);
+        }
+
+        .tab-bar {
+            display: flex;
+            gap: 6px;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+        }
+        .tab-btn {
+            flex: 1;
+            min-width: 50px;
+            padding: 8px 4px;
+            background: rgba(255,255,255,0.04);
+            border: 1px solid #2a0a0a;
+            border-radius: 30px;
+            color: #885555;
+            font-size: 11px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+            letter-spacing: 0.5px;
+        }
+        .tab-btn i {
+            display: block;
+            font-size: 16px;
+            margin-bottom: 2px;
+        }
+        .tab-btn.active {
+            background: rgba(255, 0, 0, 0.15);
+            border-color: #ff1a1a;
+            color: #ff4d4d;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.2);
+        }
+        .tab-btn:active {
+            transform: scale(0.94);
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+        .tab-content.active {
+            display: block;
+        }
+
+        .feature-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.02);
+            padding: 10px 14px;
+            border-radius: 14px;
+            margin-bottom: 6px;
+            border: 1px solid #1f0a0a;
+            transition: all 0.2s;
+        }
+        .feature-item:active {
+            background: rgba(255, 0, 0, 0.05);
+        }
+        .feature-item .feat-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .feature-item .feat-left i {
+            width: 24px;
+            color: #aa3333;
+            font-size: 16px;
+            text-align: center;
+        }
+        .feature-item .feat-left .feat-name {
+            color: #eee;
+            font-size: 14px;
+            font-weight: 600;
+        }
+        .feature-item .feat-left .feat-desc {
+            color: #664444;
+            font-size: 10px;
+            display: block;
+            margin-top: 1px;
+        }
+        .switch {
+            position: relative;
+            width: 40px;
+            height: 22px;
+            background: #2a0a0a;
+            border-radius: 40px;
+            cursor: pointer;
+            transition: background 0.25s;
+            flex-shrink: 0;
+            border: 1px solid #4a1a1a;
+        }
+        .switch.on {
+            background: #cc0000;
+            border-color: #ff1a1a;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);
+        }
+        .switch .slider {
+            position: absolute;
+            top: 3px;
+            left: 3px;
+            width: 14px;
+            height: 14px;
+            background: #fff;
+            border-radius: 50%;
+            transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .switch.on .slider {
+            transform: translateX(18px);
+        }
+
+        .slider-container {
+            margin: 10px 0 6px;
+            padding: 10px 14px;
+            background: rgba(255, 0, 0, 0.04);
+            border-radius: 14px;
+            border: 1px solid #2a0a0a;
+            display: none;
+            align-items: center;
+            gap: 14px;
+            animation: fadeIn 0.3s;
+        }
+        .slider-container.visible {
+            display: flex;
+        }
+        .slider-container label {
+            color: #cc6666;
+            font-size: 13px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .slider-container input[type="range"] {
+            flex: 1;
+            -webkit-appearance: none;
+            height: 4px;
+            background: #2a0a0a;
+            border-radius: 10px;
+            outline: none;
+        }
+        .slider-container input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 18px;
+            height: 18px;
+            background: #ff1a1a;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+            border: 2px solid #fff;
+        }
+        .slider-container .size-label {
+            color: #ddd;
+            font-weight: 700;
+            min-width: 35px;
+            text-align: right;
+        }
+
+        /* ESP Overlay - luôn ẩn trừ khi có class active */
+        #espOverlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 99998;
+            display: none !important; /* ẩn mặc định */
+            justify-content: center;
+            align-items: center;
+        }
+        #espOverlay.active {
+            display: flex !important; /* hiện khi có class active */
+        }
+
+        #espCircle {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 3px solid rgba(255, 0, 0, 0.9);
+            box-shadow: 0 0 80px rgba(255, 0, 0, 0.6), inset 0 0 80px rgba(255, 0, 0, 0.2);
+            background: rgba(255, 0, 0, 0.05);
+            transition: width 0.2s, height 0.2s;
+            position: relative;
+            animation: circlePulse 2s infinite;
+        }
+        @keyframes circlePulse {
+            0% { box-shadow: 0 0 60px rgba(255, 0, 0, 0.4), inset 0 0 60px rgba(255, 0, 0, 0.1); }
+            50% { box-shadow: 0 0 100px rgba(255, 0, 0, 0.8), inset 0 0 100px rgba(255, 0, 0, 0.3); }
+            100% { box-shadow: 0 0 60px rgba(255, 0, 0, 0.4), inset 0 0 60px rgba(255, 0, 0, 0.1); }
+        }
+        #espCircle::after {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            border-radius: 50%;
+            border: 1px dashed rgba(255, 0, 0, 0.3);
+            animation: spin 10s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        #espCircle::before {
+            content: '+';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: rgba(255, 0, 0, 0.5);
+            font-size: 40px;
+            font-weight: 100;
+        }
+
+           .toast {
+            position: fixed;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%) translateY(80px);
+            background: #1a0a0a;
+            backdrop-filter: blur(16px);
+            color: #ffcccc;
+            padding: 14px 32px;
+            border-radius: 60px;
+            font-size: 14px;
+            font-weight: 700;
+            border: 1px solid #4a1a1a;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.9);
+            opacity: 0;
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            pointer-events: none;
+            z-index: 999999;
+            white-space: nowrap;
+            letter-spacing: 0.5px;
+        }
+        .toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
+        }
+
+        @media (max-width: 480px) {
+            .app-container { padding: 18px 14px; border-radius: 28px; }
+            .login-title { font-size: 28px; }
+            #floatMenu { left: 10px; right: 10px; padding: 14px 12px; }
+            .tab-btn { font-size: 10px; padding: 6px 2px; }
+            .tab-btn i { font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="app-container" id="app">
+        <div id="loginScreen">
+            <div class="login-title">🔥 FF HACK</div>
+            <div class="login-sub">• premium pro max •</div>
+            <div class="input-group">
+                <i class="fas fa-key"></i>
+                <input type="text" id="keyInput" placeholder="Nhập key bí mật" autocomplete="off">
+            </div>
+            <button class="btn-primary" id="loginBtn"><i class="fas fa-unlock-alt"></i> Kích hoạt</button>
+            <div id="loginError"></div>
+            <div class="key-hint">
+                <strong>Key:</strong> MODVIPVN · MENUHACK123 · MENUHACK2026 · MENUVIP · MENUBIMAT
+            </div>
+        </div>
+
+        <div id="mainScreen">
+            <div class="main-header">
+                <h2><i class="fas fa-skull"></i> FF PRO</h2>
+                <span class="user-badge"><i class="fas fa-crown"></i> VIP</span>
+            </div>
+            <div class="perm-card" id="permCard">
+                <div class="perm-text">
+                    <i class="fas fa-eye"></i> Quyền hiển thị trên ứng dụng khác
+                    <small>Cho phép menu hiển thị khi đang chơi game</small>
+                </div>
+                <button class="btn-perm" id="permBtn"><i class="fas fa-shield-alt"></i> Cấp</button>
+            </div>
+            <div class="menu-toggle-area" id="menuToggleArea">
+                <span><i class="fas fa-bars"></i> MENU CHÍNH</span>
+                <div class="toggle" id="menuToggle">
+                    <div class="knob"></div>
+                </div>
+            </div>
+            <div style="color:#553333; text-align:center; font-size:12px; margin-top:18px; letter-spacing:1px;">
+                <i class="fas fa-info-circle"></i> Bật menu để sử dụng các tính năng
+            </div>
+        </div>
+    </div>
+
+    <div id="floatMenu">
+        <div class="float-header" id="floatHeader">
+            <span class="title"><i class="fas fa-robot"></i> FF MENU</span>
+            <button class="float-close" id="floatClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="tab-bar">
+            <button class="tab-btn active" data-tab="tabAimbot"><i class="fas fa-crosshairs"></i> Aim</button>
+            <button class="tab-btn" data-tab="tabESP"><i class="fas fa-eye"></i> ESP</button>
+            <button class="tab-btn" data-tab="tabVisual"><i class="fas fa-palette"></i> Visual</button>
+            <button class="tab-btn" data-tab="tabMisc"><i class="fas fa-sliders-h"></i> Misc</button>
+            <button class="tab-btn" data-tab="tabSettings"><i class="fas fa-cog"></i> Settings</button>
+        </div>
+        <div id="tabAimbot" class="tab-content active"></div>
+        <div id="tabESP" class="tab-content"></div>
+        <div id="tabVisual" class="tab-content"></div>
+        <div id="tabMisc" class="tab-content"></div>
+        <div id="tabSettings" class="tab-content"></div>
+        <div class="slider-container" id="circleSlider">
+            <label><i class="fas fa-expand-arrows-alt"></i> Size</label>
+            <input type="range" id="circleSizeRange" min="80" max="380" value="200">
+            <span class="size-label" id="sizeLabel">200</span>
+        </div>
+    </div>
+
+    <!-- ESP Overlay - mặc định ẩn, chỉ hiện khi có class active -->
+    <div id="espOverlay">
+        <div id="espCircle"></div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script>
+        (function() {
+            'use strict';
+
+            // ===== VALID KEYS =====
+            const VALID_KEYS = ['MODVIPVN', 'MENUHACK123', 'MENUHACK2026', 'MENUVIP', 'MENUBIMAT'];
+
+            // ===== FEATURES =====
+            const FEATURES = {
+                tabAimbot: [
+                    { id: 'aimlock', icon: 'fa-crosshairs', name: 'Aimlock', desc: 'Khóa mục tiêu tự động' },
+                    { id: 'aimbot', icon: 'fa-bullseye', name: 'Aimbot', desc: 'Tự động ngắm bắn' },
+                    { id: 'head_lock', icon: 'fa-skull', name: 'Ghim Đầu', desc: 'Tự động nhắm đầu' },
+                    { id: 'no_recoil', icon: 'fa-wave-square', name: 'Không giật', desc: 'Triệt tiêu giật súng' },
+                    { id: 'auto_fire', icon: 'fa-bolt', name: 'Auto Fire', desc: 'Tự động bắn khi ngắm' },
+                ],
+                tabESP: [
+                    { id: 'esp', icon: 'fa-eye', name: 'Vòng Tròn ESP', desc: 'Hiển thị vòng tròn định vị' },
+                    { id: 'custom_ring', icon: 'fa-sliders-h', name: 'Tùy chỉnh vòng tròn', desc: 'Điều chỉnh kích thước' },
+                    { id: 'esp_box', icon: 'fa-vector-square', name: 'ESP Box', desc: 'Khung bao quanh đối thủ' },
+                    { id: 'esp_line', icon: 'fa-ruler', name: 'ESP Line', desc: 'Đường dẫn đến đối thủ' },
+                    { id: 'esp_health', icon: 'fa-heartbeat', name: 'Health Bar', desc: 'Hiển thị thanh máu' },
+                ],
+                tabVisual: [
+                    { id: 'wallhack', icon: 'fa-ghost', name: 'Wallhack', desc: 'Xuyên tường (giả)' },
+                    { id: 'chams', icon: 'fa-paint-brush', name: 'Chams', desc: 'Tô màu đối thủ' },
+                    { id: 'fov', icon: 'fa-circle', name: 'FOV Changer', desc: 'Thay đổi góc nhìn' },
+                    { id: 'no_fog', icon: 'fa-cloud', name: 'Xóa sương mù', desc: 'Loại bỏ sương mù' },
+                    { id: 'brightness', icon: 'fa-sun', name: 'Tăng sáng', desc: 'Tăng độ sáng map' },
+                ],
+                tabMisc: [
+                    { id: 'straight_bullet', icon: 'fa-bullseye', name: 'Đạn Thẳng', desc: 'Bỏ qua trọng lực' },
+                    { id: 'fast_run', icon: 'fa-running', name: 'Chạy nhanh', desc: 'Tăng tốc di chuyển' },
+                    { id: 'jump_high', icon: 'fa-arrow-up', name: 'Nhảy cao', desc: 'Tăng chiều cao nhảy' },
+                    { id: 'fly_mode', icon: 'fa-feather-alt', name: 'Bay', desc: 'Chế độ bay' },
+                    { id: 'teleport', icon: 'fa-magic', name: 'Dịch chuyển', desc: 'Dịch chuyển tức thời' },
+                ],
+                tabSettings: [
+                    { id: 'show_fps', icon: 'fa-tachometer-alt', name: 'Hiển thị FPS', desc: 'Hiển thị số khung hình' },
+                    { id: 'show_ping', icon: 'fa-wifi', name: 'Hiển thị Ping', desc: 'Hiển thị độ trễ' },
+                    { id: 'anti_ban', icon: 'fa-shield-virus', name: 'Anti-Ban', desc: 'Chống phát hiện (giả)' },
+                    { id: 'save_config', icon: 'fa-save', name: 'Lưu cấu hình', desc: 'Lưu cài đặt hiện tại' },
+                    { id: 'load_config', icon: 'fa-upload', name: 'Tải cấu hình', desc: 'Tải cài đặt đã lưu' },
+                ]
+            };
+
+            // ===== DOM REFS =====
+            const loginScreen = document.getElementById('loginScreen');
+            const mainScreen = document.getElementById('mainScreen');
+            const keyInput = document.getElementById('keyInput');
+            const loginBtn = document.getElementById('loginBtn');
+            const loginError = document.getElementById('loginError');
+            const menuToggle = document.getElementById('menuToggle');
+            const menuToggleArea = document.getElementById('menuToggleArea');
+            const floatMenu = document.getElementById('floatMenu');
+            const floatClose = document.getElementById('floatClose');
+            const permBtn = document.getElementById('permBtn');
+            const permCard = document.getElementById('permCard');
+            const toast = document.getElementById('toast');
+            const espOverlay = document.getElementById('espOverlay');
+            const espCircle = document.getElementById('espCircle');
+            const circleSlider = document.getElementById('circleSlider');
+            const circleSizeRange = document.getElementById('circleSizeRange');
+            const sizeLabel = document.getElementById('sizeLabel');
+
+            let isMenuOpen = false;
+            let featureStates = {};
+            let espActive = false;
+            let currentTab = 'tabAimbot';
+
+            // ===== AUDIO =====
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            let audioCtx = null;
+
+            function playBeep(freq = 800, duration = 100, type = 'sine', vol = 0.15) {
+                try {
+                    if (!audioCtx) audioCtx = new AudioCtx();
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = type;
+                    osc.frequency.value = freq;
+                    gain.gain.value = vol;
+                    gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration / 1000);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start();
+                    osc.stop(audioCtx.currentTime + duration / 1000);
+                } catch (_) {}
+            }
+
+            function playSuccess() {
+                playBeep(1200, 150, 'sine', 0.2);
+                setTimeout(() => playBeep(1500, 150, 'sine', 0.2), 200);
+            }
+            function playToggle() { playBeep(600, 80, 'sine', 0.15); }
+            function playClick() { playBeep(900, 50, 'sine', 0.1); }
+
+            // ===== TOAST =====
+            let toastTimer = null;
+            function showToast(msg, isSuccess = true) {
+                toast.textContent = msg;
+                toast.style.color = isSuccess ? '#ffcccc' : '#ff6666';
+                toast.classList.add('show');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+                if (isSuccess) playToggle();
+            }
+
+            // ===== SYNC ESP STATE =====
+            function syncESPState() {
+                const isEspOn = featureStates['esp'] || false;
+                espActive = isEspOn;
+                espOverlay.classList.toggle('active', isEspOn);
+                // Nếu ESP tắt thì ẩn slider luôn
+                if (!isEspOn) {
+                    circleSlider.classList.remove('visible');
+                } else {
+                    // Nếu ESP bật và custom_ring cũng bật thì hiện slider
+                    if (featureStates['custom_ring']) {
+                        circleSlider.classList.add('visible');
+                    }
+                }
+            }
+
+            // ===== RENDER FEATURES =====
+            function renderFeatures() {
+                try {
+                    document.querySelectorAll('.tab-content').forEach(el => el.innerHTML = '');
+
+                    Object.keys(FEATURES).forEach(tabId => {
+                        const container = document.getElementById(tabId);
+                        if (!container) return;
+                        const features = FEATURES[tabId];
+                        features.forEach(f => {
+                            const state = featureStates[f.id] || false;
+                            const div = document.createElement('div');
+                            div.className = 'feature-item';
+                            div.innerHTML = `
+                                <div class="feat-left">
+                                    <i class="fas ${f.icon}"></i>
+                                    <div>
+                                        <span class="feat-name">${f.name}</span>
+                                        <span class="feat-desc">${f.desc}</span>
+                                    </div>
+                                </div>
+                                <div class="switch ${state ? 'on' : ''}" data-feat="${f.id}">
+                                    <div class="slider"></div>
+                                </div>
+                            `;
+                            container.appendChild(div);
+
+                            const sw = div.querySelector('.switch');
+                            sw.addEventListener('click', function(e) {
+                                e.stopPropagation();
+                                const featId = this.dataset.feat;
+                                const isOn = this.classList.toggle('on');
+                                featureStates[featId] = isOn;
+                                // Tìm tên feature
+                                let featName = featId;
+                                for (const t in FEATURES) {
+                                    const found = FEATURES[t].find(item => item.id === featId);
+                                    if (found) { featName = found.name; break; }
+                                }
+                                showToast(`${isOn ? '🟢 Bật' : '🔴 Tắt'} ${featName}`);
+
+                                // Gọi sync để cập nhật overlay
+                                syncESPState();
+
+                                if (featId === 'custom_ring') {
+                                    if (isOn && espActive) {
+                                        circleSlider.classList.add('visible');
+                                    } else {
+                                        circleSlider.classList.remove('visible');
+                                    }
+                                    if (isOn) showToast('🎯 Kéo thanh trượt để điều chỉnh kích thước');
+                                }
+                                if (featId === 'wallhack' || featId === 'fly_mode') {
+                                    playBeep(300, 200, 'sawtooth', 0.1);
+                                }
+                            });
+                        });
+                    });
+
+                    // Sau khi render, đồng bộ ESP
+                    syncESPState();
+                    activateTab(currentTab);
+                } catch (err) {
+                    console.error('Render error:', err);
+                    loginError.textContent = 'Lỗi hiển thị menu: ' + err.message;
+                }
+            }
+
+            // ===== TAB SWITCHING =====
+            function activateTab(tabId) {
+                currentTab = tabId;
+                document.querySelectorAll('.tab-btn').forEach(btn => {
+                    btn.classList.toggle('active', btn.dataset.tab === tabId);
+                });
+                document.querySelectorAll('.tab-content').forEach(el => {
+                    el.classList.toggle('active', el.id === tabId);
+                });
+                playClick();
+            }
+
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    activateTab(this.dataset.tab);
+                });
+            });
+
+            // ===== MENU TOGGLE =====
+            function toggleMenu(open) {
+                if (open === undefined) open = !isMenuOpen;
+                isMenuOpen = open;
+                menuToggle.classList.toggle('active', isMenuOpen);
+                floatMenu.classList.toggle('open', isMenuOpen);
+                if (isMenuOpen) {
+                    showToast('📂 Menu mở');
+                    playBeep(500, 100);
+                } else {
+                    showToast('📂 Menu đóng');
+                    playBeep(300, 100);
+                }
+            }
+
+            menuToggle.addEventListener('click', function(e) {
+                e.stopPropagation();
+                toggleMenu();
+            });
+            menuToggleArea.addEventListener('click', function(e) {
+                if (!e.target.closest('.toggle')) {
+                    toggleMenu();
+                }
+            });
+
+            floatClose.addEventListener('click', function() {
+                toggleMenu(false);
+            });
+
+            // ===== PERMISSION =====
+            permBtn.addEventListener('click', function() {
+                if (!this.classList.contains('granted')) {
+                    this.classList.add('granted');
+                    this.innerHTML = '<i class="fas fa-check-circle"></i> Đã cấp';
+                    permCard.style.borderLeftColor = '#00aa00';
+                    showToast('✅ Quyền hiển thị trên ứng dụng khác đã được cấp (giả)');
+                    playSuccess();
+                } else {
+                    showToast('ℹ️ Quyền đã được cấp');
+                }
+            });
+
+            // ===== CIRCLE SIZE =====
+            circleSizeRange.addEventListener('input', function() {
+                const val = this.value;
+                sizeLabel.textContent = val;
+                espCircle.style.width = val + 'px';
+                espCircle.style.height = val + 'px';
+                playBeep(400, 20, 'sine', 0.05);
+            });
+
+  // ===== DRAG FLOAT MENU =====
+            let drag = false;
+            let offsetX, offsetY;
+            const header = document.getElementById('floatHeader');
+
+            header.addEventListener('mousedown', function(e) {
+                if (e.target.closest('.float-close')) return;
+                drag = true;
+                const rect = floatMenu.getBoundingClientRect();
+                offsetX = e.clientX - rect.left;
+                offsetY = e.clientY - rect.top;
+                floatMenu.style.cursor = 'grabbing';
+            });
+            document.addEventListener('mousemove', function(e) {
+                if (!drag) return;
+                let x = e.clientX - offsetX;
+                let y = e.clientY - offsetY;
+                x = Math.max(0, Math.min(window.innerWidth - floatMenu.offsetWidth, x));
+                y = Math.max(0, Math.min(window.innerHeight - floatMenu.offsetHeight, y));
+                floatMenu.style.left = x + 'px';
+                floatMenu.style.top = y + 'px';
+                floatMenu.style.right = 'auto';
+                floatMenu.style.margin = '0';
+            });
+            document.addEventListener('mouseup', function() {
+                drag = false;
+                floatMenu.style.cursor = 'grab';
+            });
+
+            header.addEventListener('touchstart', function(e) {
+                if (e.target.closest('.float-close')) return;
+                const touch = e.touches[0];
+                const rect = floatMenu.getBoundingClientRect();
+                offsetX = touch.clientX - rect.left;
+                offsetY = touch.clientY - rect.top;
+                drag = true;
+            });
+            document.addEventListener('touchmove', function(e) {
+                if (!drag) return;
+                const touch = e.touches[0];
+                let x = touch.clientX - offsetX;
+                let y = touch.clientY - offsetY;
+                x = Math.max(0, Math.min(window.innerWidth - floatMenu.offsetWidth, x));
+                y = Math.max(0, Math.min(window.innerHeight - floatMenu.offsetHeight, y));
+                floatMenu.style.left = x + 'px';
+                floatMenu.style.top = y + 'px';
+                floatMenu.style.right = 'auto';
+                floatMenu.style.margin = '0';
+            });
+            document.addEventListener('touchend', function() { drag = false; });
+
+            // ===== LOGIN =====
+            function attemptLogin() {
+                try {
+                    const key = keyInput.value.trim();
+                    if (!key) {
+                        loginError.textContent = '⚠️ Nhập key!';
+                        playBeep(200, 300, 'sawtooth', 0.1);
+                        return;
+                    }
+                    if (VALID_KEYS.includes(key)) {
+                        loginError.textContent = '';
+                        loginScreen.style.display = 'none';
+                        mainScreen.style.display = 'block';
+
+                        // Khởi tạo featureStates
+                        featureStates = {};
+                        for (const t in FEATURES) {
+                            FEATURES[t].forEach(f => {
+                                featureStates[f.id] = false;
+                            });
+                        }
+
+                        // Render menu
+                        renderFeatures();
+
+                        // Đảm bảo ESP tắt
+                        espOverlay.classList.remove('active');
+                        espActive = false;
+
+                        playSuccess();
+                        showToast('🎉 Đăng nhập thành công!', true);
+                        setTimeout(() => toggleMenu(true), 500);
+                    } else {
+                        loginError.textContent = '❌ Key sai!';
+                        keyInput.value = '';
+                        keyInput.focus();
+                        playBeep(200, 300, 'sawtooth', 0.15);
+                        keyInput.style.borderColor = '#ff1a1a';
+                        setTimeout(() => keyInput.style.borderColor = '', 800);
+                    }
+                } catch (err) {
+                    loginError.textContent = 'Lỗi: ' + err.message;
+                    console.error(err);
+                }
+            }
+
+            loginBtn.addEventListener('click', attemptLogin);
+            keyInput.addEventListener('keydown', e => { if (e.key === 'Enter') attemptLogin(); });
+
+            // ===== PARTICLE SYSTEM =====
+            const canvas = document.getElementById('particleCanvas');
+            const ctx = canvas.getContext('2d');
+            let particles = [];
+            const NUM_PARTICLES = 80;
+
+            function resizeCanvas() {
+                canvas.width = window.innerWidth;
+                canvas.height = window.innerHeight;
+            }
+            window.addEventListener('resize', resizeCanvas);
+            resizeCanvas();
+
+            class Particle {
+                constructor() {
+                    this.x = Math.random() * canvas.width;
+                    this.y = Math.random() * canvas.height;
+                    this.size = Math.random() * 2 + 0.5;
+                    this.speedX = (Math.random() - 0.5) * 0.5;
+                    this.speedY = (Math.random() - 0.5) * 0.5;
+                    this.opacity = Math.random() * 0.5 + 0.2;
+                }
+                update() {
+                    this.x += this.speedX;
+                    this.y += this.speedY;
+                    if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+                    if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+                }
+                draw() {
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(255, 50, 50, ${this.opacity})`;
+                    ctx.fill();
+                }
+            }
+
+            for (let i = 0; i < NUM_PARTICLES; i++) {
+                particles.push(new Particle());
+            }
+
+            function animateParticles() {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                particles.forEach(p => { p.update(); p.draw(); });
+                for (let i = 0; i < particles.length; i++) {
+                    for (let j = i + 1; j < particles.length; j++) {
+                        const dx = particles[i].x - particles[j].x;
+                        const dy = particles[i].y - particles[j].y;
+                        const dist = Math.sqrt(dx*dx + dy*dy);
+                        if (dist < 150) {
+                            ctx.beginPath();
+                            ctx.moveTo(particles[i].x, particles[i].y);
+                            ctx.lineTo(particles[j].x, particles[j].y);
+                            ctx.strokeStyle = `rgba(255, 50, 50, ${0.1 * (1 - dist/150)})`;
+                            ctx.lineWidth = 0.5;
+                            ctx.stroke();
+                        }
+                    }
+                }
+                requestAnimationFrame(animateParticles);
+            }
+            animateParticles();
+
+            // ===== INIT =====
+            loginScreen.style.display = 'block';
+            mainScreen.style.display = 'none';
+            keyInput.focus();
+            // Đảm bảo ESP ẩn
+            espOverlay.classList.remove('active');
+            espCircle.style.width = '200px';
+            espCircle.style.height = '200px';
+            circleSlider.classList.remove('visible');
+
+            console.log('🔥 FF HACK PRO MAX - ESP fixed');
+        })();
+    </script>
+</body>
+</html>
+```
